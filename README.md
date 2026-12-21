@@ -32,3 +32,14 @@ This study explores statistical and predictive modeling techniques for housing p
 - **Ammar Abdelfattah**
 - Department of Computer / Systems Engineering
 - **New Ismailia National University (NINU)**
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![House Price Prediction cover](https://capsule-render.vercel.app/api?type=waving&color=0:ff9966,100:ff5e62&height=160&section=header&text=House%20Price%20Prediction&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![House Price Prediction repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=House-Price-Prediction-ML&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
