@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">House Price Prediction logo</title>
+  <desc id="desc">A house outline with a rising valuation chart inside it.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9966"/>
+      <stop offset="1" stop-color="#ff5e62"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#bg)"/>
+  <path d="M256 96 L424 240 L388 240 L388 400 L124 400 L124 240 L88 240 Z" fill="#ffffff"/>
+  <polyline points="176,348 232,300 272,324 336,252" fill="none" stroke="#ff5e62" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="176" cy="348" r="17" fill="#ff9966"/>
+  <circle cx="232" cy="300" r="17" fill="#ff9966"/>
+  <circle cx="272" cy="324" r="17" fill="#ff9966"/>
+  <path d="M300 246 L342 246 L342 288" fill="none" stroke="#ff5e62" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

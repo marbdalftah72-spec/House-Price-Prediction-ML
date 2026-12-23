@@ -43,3 +43,28 @@ This study explores statistical and predictive modeling techniques for housing p
 ![House Price Prediction repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=House-Price-Prediction-ML&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Project Logo and Tools
+
+<div align="center">
+
+<img src="assets/logo.svg" alt="House Price Prediction logo" width="160" />
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+| Item | Logo | Link |
+|---|---|---|
+| Project logo | ![House Price Prediction logo](assets/logo.svg) | [assets/logo.svg](assets/logo.svg) |
+| Python | ![Python](https://cdn.simpleicons.org/python) | https://www.python.org/ |
+| scikit-learn | ![scikit-learn](https://cdn.simpleicons.org/scikitlearn) | https://scikit-learn.org/ |
+| Report | ![PDF](https://cdn.simpleicons.org/adobeacrobatreader) | [House_Price_Prediction_Project_Report.pdf](House_Price_Prediction_Project_Report.pdf) |
+| License | ![MIT](https://img.shields.io/badge/License-MIT-green.svg) | [LICENSE](LICENSE) |
+| Portfolio | ![GitHub Pages](https://cdn.simpleicons.org/githubpages) | https://marbdalftah72-spec.github.io/portfolio/ |
+
+Visual identity notes: [docs/VISUAL_IDENTITY.md](docs/VISUAL_IDENTITY.md)
